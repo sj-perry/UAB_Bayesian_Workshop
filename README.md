@@ -1,0 +1,1 @@
+Before we start the first day of the workshop, download the "Day1.zip" file and extract it on your own machine. It contains the four scripts we will be working on together during the first day of the workshop, as well as the file structure needed to all run the same code. The data we will use is located within the "data" subfolder.
