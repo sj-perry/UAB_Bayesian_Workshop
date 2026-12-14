@@ -1,1 +1,3 @@
-Before we start the first day of the workshop, download the "Day1.zip" file and extract it on your own machine. It contains the four scripts we will be working on together during the first day of the workshop, as well as the file structure needed to all run the same code. The data we will use is located within the "data" subfolder.
+We have completed the first day of the workshop! Updated versions of the Day1 materials are now included in the .zip folder Day1_completed.zip. If you unzip this folder on your computer after downloading it, you will see finished versions of the scripts we were working on today, cleaned up by me with some additional explanations. You will also see a new folder, "slides", which contain the slides from lesson portions of today.
+
+If you were not able to come to the workshop for Day1, but plan on coming for the other two days, I would recommended reviewing the slides and the scripts in order to familiarize yourself with the material.
